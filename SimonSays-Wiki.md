@@ -1,1 +1,0 @@
-adjuntamos la propuesta de proyecto asi como la matriz RACI
